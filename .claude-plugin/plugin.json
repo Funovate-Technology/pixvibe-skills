@@ -1,0 +1,10 @@
+{
+  "name": "pixvibe",
+  "version": "1.0.0",
+  "description": "Let your agent compress, convert, resize and clean up images, PDFs and videos in the user's own browser with PixVibe. Files added from the device are never uploaded, so it suits contracts, scans and IDs.",
+  "author": { "name": "PixVibe", "url": "https://pixvibe.ai" },
+  "homepage": "https://pixvibe.ai",
+  "repository": "https://github.com/Funovate-Technology/pixvibe-skills",
+  "license": "MIT",
+  "keywords": ["pdf", "image", "compress", "convert", "privacy", "browser", "local", "no-upload"]
+}

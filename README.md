@@ -1,0 +1,48 @@
+# PixVibe skill for AI agents
+
+An [Agent Skill](https://agentskills.io) that lets your AI agent compress, convert, resize, crop and clean up images, PDFs and videos with [PixVibe](https://pixvibe.ai), right in the user's own browser.
+
+The point is privacy. Files the agent adds from the user's device are processed inside the browser tab and never uploaded, so the agent can handle a contract scan, an ID or a personal photo without sending it to an online service. Nothing to install, and one file at a time is free without an account.
+
+The agent needs a browser it can drive: Claude in Chrome, Playwright, computer use, or similar.
+
+## What it covers
+
+Compress an image or a PDF (optionally to a target size), convert image formats, PDF to images, images to PDF, resize, crop, upscale, remove a background, remove photo metadata, make a passport or ID photo, compress a video.
+
+## Install
+
+**Claude Code**
+
+```
+/plugin marketplace add Funovate-Technology/pixvibe-skills
+/plugin install pixvibe@pixvibe
+```
+
+**Any agent that reads Agent Skills** (Claude Code, Codex, Cursor, OpenClaw and others)
+
+```
+npx skills add Funovate-Technology/pixvibe-skills
+```
+
+Or copy [`skills/pixvibe`](skills/pixvibe) into your agent's skills folder.
+
+## Example
+
+> "Compress this contract scan so it fits under 2 MB, then attach it to the form."
+
+The agent opens `https://pixvibe.ai/tools/compress-pdf?level=smaller&agent=<its name>&from=skill`, adds the PDF from the user's disk to the page, waits until the page reports `done`, downloads `<name>-compressed.pdf` and continues with the form. The PDF never leaves the computer.
+
+## How it stays private
+
+The free tools run in the browser (WebAssembly and Web Workers). Each tool page shows a "Processed locally · 0 files uploaded" badge that lists every request the page sends, so the user can check for themselves. More at https://pixvibe.ai/local-processing.
+
+Pro tools on PixVibe (the cloud HD options) do upload files; the skill tells the agent to ask the user before using them.
+
+## Updates
+
+`SKILL.md` is generated from PixVibe's [Agent Fast Lane guide](https://webforagents.org/site/pixvibe.ai/agent-fast-lane), so it follows the site's URL parameters. Please do not edit it by hand in a pull request; open an issue instead.
+
+## License
+
+MIT. PixVibe is made by Funovate Technology, Tokyo, Japan.

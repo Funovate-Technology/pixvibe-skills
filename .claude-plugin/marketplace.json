@@ -1,0 +1,15 @@
+{
+  "name": "pixvibe",
+  "description": "PixVibe's skill for AI agents: private file tools that run in the user's own browser.",
+  "owner": {
+    "name": "PixVibe",
+    "url": "https://pixvibe.ai"
+  },
+  "plugins": [
+    {
+      "name": "pixvibe",
+      "source": "./",
+      "description": "Private file tools in the user's browser: compress, convert, resize and clean up images, PDFs and videos without uploading them."
+    }
+  ]
+}
