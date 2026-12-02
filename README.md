@@ -39,6 +39,15 @@ The free tools run in the browser (WebAssembly and Web Workers). Each tool page 
 
 Pro tools on PixVibe (the cloud HD options) do upload files; the skill tells the agent to ask the user before using them.
 
+## What data goes where
+
+The skill only tells the agent how to use pixvibe.ai pages. It has no code of its own and talks to no other service.
+
+- **Files added from the device**: read by the browser tab and processed there. Their contents and names are not sent to pixvibe.ai.
+- **Files passed as `img=<url>`**: already public. The browser fetches them directly; if the other site blocks cross-origin reads, pixvibe.ai relays the file to the browser without storing it.
+- **What pixvibe.ai receives**: normal page requests, plus anonymous usage events (which tool, its settings, the agent name you pass in `agent=`, and an anonymous visitor cookie). No file contents, file names or IP addresses are stored with these events. They are kept as usage statistics. See https://pixvibe.ai/privacy.
+- **Pro tools** (cloud HD options) do upload the file, are deleted within 24 hours, and need the user's account. The skill tells the agent to ask first.
+
 ## Updates
 
 `SKILL.md` is generated from PixVibe's [Agent Fast Lane guide](https://webforagents.org/site/pixvibe.ai/agent-fast-lane), so it follows the site's URL parameters. Please do not edit it by hand in a pull request; open an issue instead.
