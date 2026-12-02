@@ -19,7 +19,20 @@ Compress an image or a PDF (optionally to a target size), convert image formats,
 /plugin install pixvibe@pixvibe
 ```
 
-**Any agent that reads Agent Skills** (Claude Code, Codex, Cursor, OpenClaw and others)
+**GitHub Copilot CLI** (reads the same marketplace file)
+
+```
+copilot plugin marketplace add Funovate-Technology/pixvibe-skills
+copilot plugin install pixvibe@pixvibe
+```
+
+**Gemini CLI**
+
+```
+gemini extensions install https://github.com/Funovate-Technology/pixvibe-skills
+```
+
+**Any agent that reads Agent Skills** (Codex, Cursor and others)
 
 ```
 npx skills add Funovate-Technology/pixvibe-skills

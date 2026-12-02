@@ -1,0 +1,43 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "pixvibe",
+  "version": "1.0.1",
+  "description": "Let your agent compress, convert, resize and clean up images, PDFs and videos in the user's own browser with PixVibe. Files added from the device are never uploaded, so it suits contracts, scans and IDs.",
+  "author": {
+    "name": "Funovate Technology",
+    "email": "jacktu@fun-innovate.com",
+    "url": "https://pixvibe.ai"
+  },
+  "homepage": "https://pixvibe.ai",
+  "repository": "https://github.com/Funovate-Technology/pixvibe-skills",
+  "license": "MIT-0",
+  "keywords": ["pdf", "image", "video", "compress", "convert", "privacy", "browser", "no-upload"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "PixVibe",
+        "shortDescription": "Private file tools in browser",
+        "longDescription": "PixVibe lets your agent compress, convert, resize, crop and clean up images, PDFs and videos in the user's own browser. Files added from the device are processed inside the browser tab and never uploaded, so the agent can handle a contract scan, an ID or a personal photo without sending it to an online service.\n\nThe agent opens a PixVibe tool page with the right settings in the URL, adds the file from the device, waits for the page to report that it is done, and downloads the result. One file at a time is free without an account. Pro tools (cloud HD options) upload the file; the skill tells the agent to ask the user first.\n\nNeeds a browser the agent can drive.",
+        "developerName": "Funovate Technology",
+        "category": "Productivity",
+        "capabilities": [
+          "Compress images and PDFs, optionally to a target size",
+          "Convert between image formats, PDF to images and images to PDF",
+          "Resize, crop, upscale, remove backgrounds and photo metadata",
+          "Make passport and ID photos, compress videos"
+        ],
+        "websiteURL": "https://pixvibe.ai",
+        "supportURL": "https://github.com/Funovate-Technology/pixvibe-skills/issues",
+        "privacyPolicyURL": "https://pixvibe.ai/privacy",
+        "termsOfServiceURL": "https://pixvibe.ai/terms",
+        "defaultPrompt": [
+          "Compress this scanned contract to under 2 MB without uploading it",
+          "Convert these HEIC photos to JPG",
+          "Turn this PDF into one long image"
+        ],
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png"
+      }
+    }
+  }
+}
