@@ -127,15 +127,18 @@ All URLs start with https://pixvibe.ai. `{name}` marks a parameter; leave out th
 
 ### Make a passport or ID photo
 
-- URL: `/tools/passport-photo?img={img}&spec={spec}&bg={bg}&out={out}&sheet={sheet}&kb={kb}&agent={agent}&download={download}`
+- URL: `/tools/passport-photo?img={img}&spec={spec}&bg={bg}&out={out}&sheet={sheet}&kb={kb}&caption={caption}&date={date}&datefmt={datefmt}&agent={agent}&download={download}`
 - Example: https://pixvibe.ai/tools/passport-photo?img=https://pixvibe.ai/agents/sample-candle.jpg&spec=us-passport
 - Parameters:
   - `img`: Source image to load and process when the page opens (Public https URL of an image)
-  - `spec`: Document size and rules (`passport-size` | `2x2` | `1x1` | `3x4` | `tamano-infantil` | `br-5x7` | `us-passport` | `us-visa` | `us-dv` | `ca-passport` | `ca-pr-card` | `uk-passport` | `ie-passport` | `schengen` | `fr-passport` | `it-passport` | `es-dni` | `nl-passport` | `be-passport` | `at-passport` | `pl-passport` | `fi-passport` | `bg-id` | `tr-passport` | `cn-passport` | `cn-visa` | `hk-passport` | `tw-passport` | `jp-passport` | `jp-my-number` | `jp-residence` | `kr-arc` | `au-passport` | `za-passport` | `in-passport` | `dz-passport` | `de-passport` | `mx-visa`)
+  - `spec`: Document size and rules (`passport-size` | `2x2` | `1x1` | `3x4` | `tamano-infantil` | `br-5x7` | `us-passport` | `us-visa` | `us-dv` | `ca-passport` | `ca-pr-card` | `uk-passport` | `ie-passport` | `schengen` | `fr-passport` | `it-passport` | `es-dni` | `nl-passport` | `be-passport` | `at-passport` | `pl-passport` | `fi-passport` | `bg-id` | `tr-passport` | `cn-passport` | `cn-visa` | `hk-passport` | `tw-passport` | `jp-passport` | `jp-my-number` | `jp-residence` | `kr-arc` | `au-passport` | `za-passport` | `in-passport` | `in-neet-ug` | `in-jee-main` | `in-cuet-ug` | `in-upsc` | `dz-passport` | `de-passport` | `mx-visa`)
   - `bg`: Background color (auto, keep, or a 6-digit hex color)
   - `out`: One photo, or a print sheet of copies (`single` | `sheet`)
   - `sheet`: Print sheet paper size (implies out=sheet) (`4x6` | `10x15` | `l` | `2l` | `a4` | `letter`)
   - `kb`: Target size of the single photo in KB (number from 1 to 102400)
+  - `caption`: Text strip printed under the photo: off, name and date, or a name tag with a signature line. The name itself is typed on the page; there is no URL parameter for it (`off` | `name` | `tag`)
+  - `date`: Date printed on the name-and-date strip (YYYY-MM-DD)
+  - `datefmt`: How the date is printed: dmy 31-12-2026, dmy-slash 31/12/2026, dmy-dot 31.12.2026, mdy 12/31/2026, ymd 2026-12-31 (`dmy` | `dmy-slash` | `dmy-dot` | `mdy` | `ymd`)
 - To finish: Results download through the page's download button. Batch processing needs the user to sign in.
 
 ### Resize an image
@@ -144,10 +147,10 @@ All URLs start with https://pixvibe.ai. `{name}` marks a parameter; leave out th
 - Example: https://pixvibe.ai/tools/resize-image?img=https://pixvibe.ai/agents/sample-candle.jpg&w=800
 - Parameters:
   - `img`: Source image to load and process when the page opens (Public https URL of an image)
-  - `w`: Width in px (only w or only h keeps the aspect ratio) (number from 1 to 16384)
-  - `h`: Height in px (number from 1 to 16384)
+  - `w`: Width in px (only w or only h keeps the aspect ratio) (number from 1 to 16383)
+  - `h`: Height in px (number from 1 to 16383)
   - `pct`: Scale in percent (number from 1 to 1000)
-  - `max`: Longest side in px (number from 1 to 16384)
+  - `max`: Longest side in px (number from 1 to 16383)
   - `fit`: How the image fills w x h (`cover` | `contain` | `stretch` | `pad`)
   - `preset`: Platform size preset (`1920x1080` | `1280x720` | `ig-square` | `ig-portrait` | `ig-tall` | `ig-story` | `yt-thumb-4k` | `yt-thumb` | `yt-shorts-thumb` | `fb-cover` | `avatar-512` | `avatar-256` | `amazon` | `etsy` | `shopify` | `ebay` | `mercadolibre`)
   - `trim`: Crop away empty borders first (`1` | `0`)
