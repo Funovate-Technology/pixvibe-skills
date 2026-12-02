@@ -45,4 +45,4 @@ Pro tools on PixVibe (the cloud HD options) do upload files; the skill tells the
 
 ## License
 
-MIT. PixVibe is made by Funovate Technology, Tokyo, Japan.
+MIT-0. PixVibe is made by Funovate Technology, Tokyo, Japan.

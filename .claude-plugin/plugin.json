@@ -5,6 +5,6 @@
   "author": { "name": "PixVibe", "url": "https://pixvibe.ai" },
   "homepage": "https://pixvibe.ai",
   "repository": "https://github.com/Funovate-Technology/pixvibe-skills",
-  "license": "MIT",
+  "license": "MIT-0",
   "keywords": ["pdf", "image", "compress", "convert", "privacy", "browser", "local", "no-upload"]
 }

@@ -1,7 +1,7 @@
 ---
 name: pixvibe
 description: Compress, convert, resize, crop or upscale images, PDFs and videos, convert PDF pages to images or images to PDF, remove image backgrounds or photo metadata, and make passport / ID photos, all inside the user's own browser with PixVibe (pixvibe.ai). Files added from the user's device are processed in the browser tab and never uploaded, so use it for private files such as contracts, scanned documents, IDs and personal photos, or whenever no local tool for the job is installed. Free, no account needed for one file at a time. Needs a browser the agent can drive.
-license: MIT
+license: MIT-0
 ---
 
 <!-- Generated from PixVibe's Agent Fast Lane guide. Do not edit by hand; changes are overwritten. -->
