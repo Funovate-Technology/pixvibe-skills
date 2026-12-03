@@ -32,6 +32,12 @@ copilot plugin install pixvibe@pixvibe
 gemini extensions install https://github.com/Funovate-Technology/pixvibe-skills
 ```
 
+**OpenClaw** (from [ClawHub](https://clawhub.ai/funovate/skills/pixvibe))
+
+```
+clawhub install @Funovate/pixvibe
+```
+
 **Any agent that reads Agent Skills** (Codex, Cursor and others)
 
 ```
